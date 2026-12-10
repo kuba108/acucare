@@ -91,8 +91,8 @@ export const POINT_CHIP_COORDINATES: Record<string, PointChipCoordinate | PointC
     { x: 69.0, y: 66.0, size: 8, label: 'Pravý ST 36' },
   ],
   'st-37': [ // Párový bod na obou holeních (2 chipy)
-    { x: 30.5, y: 65.5, size: 8, label: 'Levý ST 37' },
-    { x: 70.0, y: 65.5, size: 8, label: 'Pravý ST 37' },
+    { x: 32.7, y: 79.3, size: 8, label: 'Levý ST 37' },
+    { x: 67.4, y: 79.3, size: 8, label: 'Pravý ST 37' },
   ],
 
   // === DRÁHA SLEZINY (SP) ===
