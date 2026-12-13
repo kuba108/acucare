@@ -25,19 +25,19 @@ export default function ChipHalmPage() {
       {/* Hero Section */}
       <div className="text-center max-w-3xl mx-auto mb-16">
         <span className="text-[#50aab2] font-body text-label-md uppercase tracking-widest mb-3 inline-block font-semibold">
-          Patentovaná technologie
+          Originální česká technologie
         </span>
         <h1 className="text-headline-lg-mobile md:text-headline-xl font-headline text-[#50aab2] mb-6">
           Energetický chip HALM®
         </h1>
         <p className="text-body-lg font-body text-on-surface-variant leading-relaxed">
-          Český patentovaný energetický chip <strong>HALM® (Patent No. 24128)</strong> představuje šetrnou, 
-          neinvazivní alternativu k tradiční akupunkturní jehle. Pomocí cílené stimulace energetických bodů harmonizuje 
-          tok energie čchi (Qi) v meridiánech.
+          Energetický chip <strong>HALM®</strong> je originální český výrobek pro neinvazivní práci s akupresurními body
+          podle tradiční čínské medicíny. Přikládá se na kůži bez jehel a podle pojetí TČM podporuje harmonii toku
+          energie čchi (Qi) v meridiánech.
         </p>
       </div>
 
-      {/* Section 1: Patent Emblem & Overview Card */}
+      {/* Section 1: Chip Emblem & Overview Card */}
       <div className="bg-surface-container-lowest rounded-[28px] p-8 md:p-12 soft-shadow border border-outline-variant/30 mb-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           
@@ -54,20 +54,20 @@ export default function ChipHalmPage() {
             </div>
           </div>
 
-          {/* Patent Info Details */}
+          {/* Chip Info Details */}
           <div className="lg:col-span-7 space-y-6">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#d6f2f5] text-[#24656b] text-xs font-bold">
               <Award className="w-4 h-4" />
-              <span>Chráněný český patent č. 24128</span>
+              <span>HALM® – registrovaná ochranná známka</span>
             </div>
 
             <h2 className="text-headline-md font-headline text-[#50aab2]">
-              Bezpečná a účinná stimulace bez jehel
+              Jemná podpora akupresurních bodů bez jehel
             </h2>
 
             <p className="text-body-md font-body text-on-surface leading-relaxed">
               Chip HALM® využívá jemných biorytmických a termoelektrických vlastností pro aktivaci energetických bodů. 
-              Na rozdíl od jehel je aplikace zcela bezbolestná a vhodná pro dlouhodobé působení během běžného dne.
+              Na rozdíl od jehel je aplikace zcela bezbolestná a chip lze mít přiložený po dlouhou dobu během běžného dne.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
@@ -81,8 +81,8 @@ export default function ChipHalmPage() {
               <div className="flex items-start gap-3 p-3.5 rounded-2xl bg-surface-container-low border border-outline-variant/20">
                 <CheckCircle2 className="w-5 h-5 text-[#50aab2] shrink-0 mt-0.5" />
                 <div>
-                  <h4 className="font-bold text-sm text-on-surface font-body">Dlouhodobý účinek</h4>
-                  <p className="text-xs text-on-surface-variant">Působí po celou dobu přiložení na bod.</p>
+                  <h4 className="font-bold text-sm text-on-surface font-body">Dlouhodobé přiložení</h4>
+                  <p className="text-xs text-on-surface-variant">Lze nosit přiložený na bodu během celého dne.</p>
                 </div>
               </div>
             </div>
@@ -157,7 +157,7 @@ export default function ChipHalmPage() {
 
             <p className="text-body-md font-body text-on-surface leading-relaxed">
               Pro maximální flexibilitu nabízíme příplatkovou oboustrannou verzi chipu HALM®. 
-              Jedna strana disponuje zlatým okrajem (dodává energii), zatímco druhá strana má zelený okraj (odebírá přebytek energie).
+              Jedna strana disponuje zlatým okrajem (podle pojetí TČM dodává energii), zatímco druhá strana má zelený okraj (podle pojetí TČM odebírá přebytek energie).
             </p>
 
             <div className="p-4 rounded-2xl bg-surface-container-low border border-outline-variant/30 space-y-3">

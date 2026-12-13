@@ -75,6 +75,11 @@ export function Footer() {
             </span>
           </div>
         </div>
+
+        {/* Disclaimer */}
+        <p className="text-center text-xs font-body text-on-surface-variant">
+          Výrobek není zdravotnickým prostředkem a nenahrazuje lékařskou péči.
+        </p>
       </div>
     </footer>
   );

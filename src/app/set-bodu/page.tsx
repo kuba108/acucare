@@ -88,7 +88,7 @@ export default function SetBoduPage() {
               HALM® chip — Sestava bodů pro aplikaci
             </h1>
             <p className="text-sm text-gray-600 mt-1">
-              Patentovaná technologie č. 24128 • Vygenerováno dne {currentDate}
+              Originální česká technologie • Vygenerováno dne {currentDate}
             </p>
           </div>
           <div className="text-right text-xs text-gray-600">

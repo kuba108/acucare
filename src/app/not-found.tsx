@@ -78,7 +78,7 @@ export default function NotFound() {
               <span>Chip HALM®</span>
               <ArrowRight className="w-4 h-4 opacity-60 group-hover:translate-x-1 transition-transform" />
             </h3>
-            <p className="text-xs text-on-surface-variant">Patentovaná technologie bezihlové akupresury.</p>
+            <p className="text-xs text-on-surface-variant">Originální česká technologie bezjehlové akupresury.</p>
           </Link>
 
           <Link
